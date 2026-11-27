@@ -1,6 +1,6 @@
 module hif2jpg
 
-go 1.27.4
+go 1.25.0
 
 require (
 	github.com/gen2brain/h265 v0.2.7
